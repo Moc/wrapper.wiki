@@ -8,5 +8,6 @@
 
 * [Adding a new Wrapper](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper)
   * [Functionalities](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-functionalities)
-
+  * [Passing data](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-passing-data-through-the-wrapper)
+  
 * [FAQ](https://github.com/Moc/wrapper/wiki/FAQ-frequently-asked-questions)
