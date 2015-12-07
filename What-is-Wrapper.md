@@ -33,18 +33,18 @@ No history stored prior to 0.4
     so now it will tell you the right path to the wrapped page... no more yoursite.com)
 
 7/15/2004 ( v0.7 ) Juan
-    Modification of files pluggin and wrap config and help with the aim of returning them multilingual  
+  + Modification of files pluggin and wrap config and help with the aim of returning them multilingual  
 4/28/2005 ( v0.8 ) SuS
   + Created two new icons and removed the old one.
-    Replaced help.php with Cameron's sample help.php
-    Changed the language files. There might be still double entries among other things.
-    Included check for language file, if not found default to English.
-    Renamed wrap_conf.php to admin_config.php. This way the page renders OK in the new plugin manager.
-    Changed the layout of the admin_config.php
-    Recreated the plugin.php to make sure the file is e107 0.7 compliant
-    Corrected the way Juan commented to use // instead of ##
-    Corrected the install path from wrap_07 to wrap
-    Added some comments (helps me keep track of events)
+  + Replaced help.php with Cameron's sample help.php
+  + Changed the language files. There might be still double entries among other things.
+  + Included check for language file, if not found default to English.
+  + Renamed wrap_conf.php to admin_config.php. This way the page renders OK in the new plugin manager.
+  + Changed the layout of the admin_config.php
+  + Recreated the plugin.php to make sure the file is e107 0.7 compliant
+  + Corrected the way Juan commented to use // instead of ##    
+  + Corrected the install path from wrap_07 to wrap
+  + Added some comments (helps me keep track of events)
 
 3/18/2006 ( v0.9 ) jmstacey
 	+ Scroll bar control (Auto, Yes, or No)
