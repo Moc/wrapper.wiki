@@ -4,7 +4,7 @@
   * [Description](https://github.com/moc/wrapper/wiki/What-is-Wrapper#wiki-description)
   * [Requirements](https://github.com/moc/wrapper/wiki/What-is-Wrapper#wiki-requirements)
   * [Credits](https://github.com/moc/wrapper/wiki/What-is-Wrapper#wiki-credits)
-    * [Credits](https://github.com/moc/wrapper/wiki/What-is-Wrapper#wiki-credits)
+    * [Original changelog](https://github.com/moc/wrapper/wiki/What-is-Wrapper#original-changelog-of-the-wrap-plugin)
 
 * [Adding a new Wrapper](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper)
   * [Functionalities](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-functionalities)
