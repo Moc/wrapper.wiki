@@ -33,7 +33,8 @@ No history stored prior to 0.4
     so now it will tell you the right path to the wrapped page... no more yoursite.com)
 
 7/15/2004 ( v0.7 ) Juan
-  + Modification of files pluggin and wrap config and help with the aim of returning them multilingual  
+  + Modification of files pluggin and wrap config and help with the aim of returning them multilingual
+
 4/28/2005 ( v0.8 ) SuS
   + Created two new icons and removed the old one.
   + Replaced help.php with Cameron's sample help.php
@@ -47,21 +48,21 @@ No history stored prior to 0.4
   + Added some comments (helps me keep track of events)
 
 3/18/2006 ( v0.9 ) jmstacey
-	+ Scroll bar control (Auto, Yes, or No)
-	+ Width control (absolute or relative values accepted)
-	+ Auto height functionality
-	+ Ability to pass data to the external page
-	+ English language file cleaned up
-	+ help.php updated with new settings
-	+ Admin interface updated
+  + Scroll bar control (Auto, Yes, or No)
+  + Width control (absolute or relative values accepted)
+  + Auto height functionality
+  + Ability to pass data to the external page
+  + English language file cleaned up
+  + help.php updated with new settings
+  + Admin interface updated
 
 6/25/2006 ( v0.9.1 ) jmstacey
-	+ Corrected incorrect text on Admin level
-	+ Give URL to iframe blindly
-	+ Enabled e107 database validity check
-	+ Added passing data example to Help
-	+ Removed non English languages since they were out of date
+  + Corrected incorrect text on Admin level
+  + Give URL to iframe blindly
+  + Enabled e107 database validity check
+  + Added passing data example to Help
+  + Removed non English languages since they were out of date
 
 7/13/2006 ( v0.9.2 ) jmstacey
-	+ Changed MySQL syntax ENGINE= to TYPE= in wrap.sql
-	+ Added rough documentation example to readme
+  + Changed MySQL syntax ENGINE= to TYPE= in wrap.sql
+  + Added rough documentation example to readme
