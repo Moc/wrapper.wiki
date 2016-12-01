@@ -1,6 +1,6 @@
 A new Wrapper can easily be added through the admin area. This is also the place where you can see a list of the already existing wrappers, with options to edit them.
 
-## Functionalities ##
+## Input (parameters) ##
 **Title** *(optional)*
 If you enter a title, this is the page title that will be used for your wrapper.
 
