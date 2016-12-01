@@ -8,11 +8,11 @@ If you enter a title, this is the page title that will be used for your wrapper.
 This is the link (URL) to the website you want to display within the Wrapper.
 
 **Height** *(optional)*
-This is the height of the iframe window (in pixels). You can leave this blank. The wrapper will then display on maximum format.
+This is the height of the iframe window (in pixels). You can also set this to 0 or leave this blank. The wrapper will then display on maximum format while still looking good within your layout.
 *default value: 800 px*
 
 **Width** *(optional)*
-This is the width of the iframe window (in relative percentage). You can leave this blank. The wrapper will then display on maximum format while still looking good within your layout.
+This is the width of the iframe window (in pixels). You can also set this to 0 or leave this blank. The wrapper will then display on maximum format while still looking good within your layout.
 *default value: 100%*
 
 **Scrollbars** *(optional)*
