@@ -9,14 +9,12 @@ This is the link (URL) to the website you want to display within the Wrapper.
 
 **Height** *(optional)*
 This is the height of the iframe window (in pixels). You can also set this to 0 or leave this blank. The wrapper will then display on maximum format while still looking good within your layout.
-*default value: 800 px*
 
 **Width** *(optional)*
 This is the width of the iframe window (in pixels). You can also set this to 0 or leave this blank. The wrapper will then display on maximum format while still looking good within your layout.
-*default value: 100%*
 
 **Scrollbars** *(optional)*
-If enabled, the Wrapper frame will have scrollbars if this is neccesary to display the full website. If disabled, all scrollbars are hidden.
+If enabled, the Wrapper frame will have scrollbars if this is necessary to display the full website. If disabled, all scrollbars are hidden.
 *default value: disabled*
 
 **Userclass** *optional*
