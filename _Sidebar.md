@@ -10,8 +10,8 @@
   * [Input (parameters)](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#input-parameters)
 
 * [Functionalities](URL)
+  * [Passing data](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-passing-data-through-the-wrapper)
   * Links
   * Shortcode
-  * [Passing data](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-passing-data-through-the-wrapper)
   
 * [FAQ](https://github.com/Moc/wrapper/wiki/FAQ-frequently-asked-questions)
