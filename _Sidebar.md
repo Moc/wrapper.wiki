@@ -9,7 +9,7 @@
 * [Adding a new Wrapper](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper)
   * [Input (parameters)](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#input-parameters)
 
-* [Functionalities](URL)
+* [Functionalities](https://github.com/Moc/wrapper/wiki/Functionalities)
   * [Passing data](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-passing-data-through-the-wrapper)
   * Links
   * Shortcode
