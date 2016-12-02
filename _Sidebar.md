@@ -7,7 +7,11 @@
     * [Original changelog](https://github.com/moc/wrapper/wiki/What-is-Wrapper#original-changelog-of-the-wrap-plugin)
 
 * [Adding a new Wrapper](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper)
-  * [Functionalities](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-functionalities)
+  * [Input (parameters)](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#input-parameters)
+
+* [Functionalities](URL)
+  * Links
+  * Shortcode
   * [Passing data](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#wiki-passing-data-through-the-wrapper)
   
 * [FAQ](https://github.com/Moc/wrapper/wiki/FAQ-frequently-asked-questions)
