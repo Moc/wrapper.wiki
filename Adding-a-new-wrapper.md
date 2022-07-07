@@ -15,10 +15,13 @@ This is the width of the iframe window (in pixels). You can also set this to 0 o
 
 **Scrollbars** *(optional)*
 If enabled, the Wrapper frame will have scrollbars if this is necessary to display the full website. If disabled, all scrollbars are hidden.
-*default value: disabled*
+*default value: Off*
 
-**Userclass** *optional*
+**Userclass** *(optional)*
 Here you can define which userlass is able to access this Wrapper.
 *default value: Everyone (public)*
 
+**Active** *(optional)*
+If disabled (inactive), an error message will be displayed instead of the Wrapper.
+*default value: On*
 
