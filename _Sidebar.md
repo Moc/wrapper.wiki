@@ -9,6 +9,9 @@
 * [Adding a new Wrapper](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper)
   * [Input (parameters)](https://github.com/moc/wrapper/wiki/Adding-a-new-wrapper#input-parameters)
 
+* [Preferences](https://github.com/Moc/wrapper/wiki/Preferences)
+  * [Default Wrapper Frontpage](https://github.com/Moc/wrapper/wiki/Preferences#default-wrapper-frontpage)
+
 * [Functionalities](https://github.com/Moc/wrapper/wiki/Functionalities)
   * [Links](https://github.com/Moc/wrapper/wiki/Functionalities#links)
   * [Shortcode](https://github.com/Moc/wrapper/wiki/Functionalities#shortcode)
