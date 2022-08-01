@@ -7,6 +7,8 @@ The SEF URL is: http://www.yourwebsite.com/wrapper/ID/WRAPPERTITLE
 
 The regular URL is: http://www.yourwebsite.com/e107_plugins/wrapper/wrapper.php?1
 
+As of Wrapper version 1.4.0, you can also set an alias in the SEF URLs setttings. This allows you to change the word "Wrapper" in the URL. 
+
 ## Shortcode ##
 
 You can include the Wrapper in any page you want, by using a shortcode. 
